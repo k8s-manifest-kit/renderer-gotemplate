@@ -16,8 +16,8 @@ github.com/k8s-manifest-kit/pkg v0.2.1-0.20261225195939-9c8003813430 h1:Vsq/GQUF
 github.com/k8s-manifest-kit/pkg v0.2.1-0.20261225195939-9c8003813430/go.mod h1:VcWlMagPRxAJzaIJhu1sQ6Jk3wiXegboMaKXS7eUi+s=
 github.com/lburgazzoli/gomega-matchers v0.7.0 h1:K5E/wn7OEGyozIu6Sx6YNoSq+x23bS9fL+VQrGDS5fA=
 github.com/lburgazzoli/gomega-matchers v0.7.0/go.mod h1:AW4P96celpEa/ggSzSMg8xgWxrJ9Bp3xxqigGEKivJU=
-github.com/onsi/gomega v1.47.5 h1:e1cmco+NPQKOGXyXjHfuSIP7ZpBgRSm4g1QivrUjJT0=
-github.com/onsi/gomega v1.47.5/go.mod h1:1AlNjg7LlWHAPZ1sb4dQZajlE80od5Z2gJzxToZVsxk=
+github.com/onsi/gomega v1.47.6 h1:UjRBdnP1Fm4Ll6MYIfCSCiCIrtmccLaXOsIJefk/8gU=
+github.com/onsi/gomega v1.47.6/go.mod h1:1AlNjg7LlWHAPZ1sb4dQZajlE80od5Z2gJzxToZVsxk=
 github.com/pmezard/go-difflib v1.0.1-0.20181226105442-5d4384ee4fb2 h1:Jamvg5psRIccs7FGNTlIRMkT8wgtp5eCXdBlqhYGL6U=
 github.com/pmezard/go-difflib v1.0.1-0.20181226105442-5d4384ee4fb2/go.mod h1:iKH77koFhYxTK1pcRnkKkqfTogsbg7gZNVY4sRDYZ/4=
 github.com/rs/xid v1.6.0 h1:fV591PaemRlL6JfRxGDEPl69wICngIQ3shQtzfy2gxU=
